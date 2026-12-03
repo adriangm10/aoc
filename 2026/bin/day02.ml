@@ -1,7 +1,7 @@
 module CharMap = Map.Make (Char)
 
 let count_chars program =
-  List.fold_left
+  String.fold_left
     (fun acc c ->
       match CharMap.find_opt c acc with
       | Some n -> CharMap.add c (n + 1) acc
@@ -47,5 +47,4 @@ let () =
   let program = Utils.read_all "inputs/day02.txt" in
 
   Printf.printf "Part1: %d\n" (calc_distance program);
-  Printf.printf "Part2: %d\n"
-    (max_distance (String.to_seq program |> List.of_seq))
+  Printf.printf "Part2: %d\n" (max_distance program)
