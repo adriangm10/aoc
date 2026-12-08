@@ -1,4 +1,4 @@
 (executables
- (public_names day1 day2 day3 day5)
- (names day01 day02 day03 day05)
+ (public_names day1 day2 day3 day5 day7)
+ (names day01 day02 day03 day05 day07)
  (libraries utils))
